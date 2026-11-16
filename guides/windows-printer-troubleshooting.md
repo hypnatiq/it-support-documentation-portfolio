@@ -15,7 +15,7 @@ Use this runbook to isolate a Windows printing issue without making unnecessary 
 - Capture the current printer name, connection type, port, driver, queue, and configuration before a change.
 - Keep a rollback path. A factory reset is a last resort and may erase network, scan, address-book, and security settings.
 
-## 1. Define the symptom and what is affected
+## 1. Define the symptom and who is affected
 
 Record:
 
@@ -53,7 +53,7 @@ Restart-Service -Name Spooler
 
 Do not manually delete spool files unless normal queue clearing and an approved spooler restart fail. Record any destructive queue action.
 
-## 4. Isolate whether the issue follows the application, user, or workstation
+## 4. Isolate the application, user, or workstation cause
 
 - Print a new plain-text document from another application.
 - Test the same document type with another known-good file.

@@ -14,7 +14,7 @@ Use this runbook to isolate an unavailable camera or recording view across five 
 - Avoid power cycling a recorder during an active export, update, disk rebuild, investigation, or critical recording window.
 - Do not expose camera or recorder interfaces directly to the public internet.
 
-## 1. Define what is affected and the impact
+## 1. Define who and what is affected
 
 Record:
 

@@ -73,7 +73,7 @@ Escalate when the issue requires different authority, tooling, ownership, or exp
 
 Before reassignment:
 
-- Confirm what is affected and set the priority.
+- Confirm who and what is affected, then set the priority.
 - Complete safe first-line checks.
 - Record evidence and results.
 - State the specific reason for escalation.
@@ -116,7 +116,7 @@ Do not state a root cause when evidence supports only correlation or temporary r
 ## Quality checklist
 
 - One clear issue and owner
-- Accurate impact and priority
+- Accurate affected users, systems, and priority
 - No secrets or unnecessary personal data
 - Chronological evidence
 - Changes separated from observations
