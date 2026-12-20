@@ -1,10 +1,8 @@
 # IT Support Documentation Portfolio
 
-Sanitized, vendor-neutral support documentation by Hanzley Philippeaux.
+I wrote these guides to help another technician pick up a ticket without starting over. I record what the user was trying to do, what still worked and what happened after each test. Before I close a ticket, I ask the user to repeat the task that failed.
 
-This portfolio shows how I approach technical support work: confirm who and what is affected, gather evidence, start with the safest useful check, change one condition at a time, validate the user's original issue, and escalate with clear notes when the work reaches my access or responsibility limits.
-
-The documents were rebuilt from my own support-writing methods and incident notes. Employer, customer, employee, credential, account, device, network, ticket, and internal-system details were removed.
+I recreated these examples from my own troubleshooting notes and removed identifying details about people, employers, devices and internal systems.
 
 ## How I approach two common support problems
 
@@ -50,14 +48,14 @@ That sequence helps me distinguish a device configuration issue from an access i
 4. Change one condition at a time.
 5. Record the result after each change.
 6. Escalate with evidence when the work reaches my access, authority, or responsibility limits.
-7. Validate the user's original workflow, not only an intermediate signal.
+7. Ask the user to repeat the original task and confirm the result.
 8. Document rollback, ownership, and follow-up.
 
 ## Experience boundary
 
-- These are portfolio reconstructions, not copies of an employer knowledge base.
+- I wrote these examples for my portfolio and kept the original employer documents private.
 - The incident case study uses a real troubleshooting approach but is anonymized and simplified.
-- Product names appear only when they are needed to cite public vendor documentation.
+- I name tools I used, such as Microsoft Intune, and link to public vendor documentation where it helps explain a step.
 - Example addresses use documentation-only ranges when an address is necessary.
 - Nothing in this portfolio authorizes bypassing access controls, changing security policy, or making an unapproved production change.
 
