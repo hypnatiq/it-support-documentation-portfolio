@@ -1,14 +1,23 @@
-# IT Support Documentation Portfolio
+# IT Support Portfolio
 
-I write support notes so another technician can pick up a ticket without asking the user to start over. These examples show how I tested equipment, worked with staff remotely and checked whether the original problem came back.
+When I pick up a computer, I want to know what failed, what I can test and how I’ll know it’s ready to go back into service. I put these cases together so you can follow the decisions I made and see what I left for the next technician.
 
-**[Start with the three case studies](#case-studies)**
+## Desktop and field support
 
-- One laptop passed four restarts after I reset the BIOS settings and reimaged Windows.
-- Another still wouldn’t charge after I reinstalled Windows and the manufacturer’s drivers. I documented the results for a repair estimate.
-- At a site that couldn’t process payments, I helped staff trace cables and find an extra router. Staff confirmed payments worked on both workstations after we corrected the connections.
+- **[Startup error and a missing network boot option](#a-laptop-that-showed-a-startup-error)**. I reset the BIOS settings, reimaged Windows over PXE and restarted the laptop four times. The error didn’t return, so I cleared it for reuse.
+- **[A laptop that shut down when unplugged](#a-laptop-that-shut-down-when-unplugged)**. The battery stayed at 0% and the USB-C ports still failed after I reinstalled Windows and the drivers. I documented the results for a repair estimate. Management decided to retire the laptop.
+- **[A site that couldn’t process payments](case-studies/anonymized-network-connectivity-incident.md)**. I helped staff trace the cables and find an extra router. After we corrected the connections, staff confirmed payments worked on both workstations.
 
-I recreated these examples from my own troubleshooting notes and removed identifying details about people, employers, devices and internal systems.
+[Read the case notes](#case-studies) · [Troubleshooting guides](#guides) · [Ticket escalation and handoff](processes/service-desk-ticket-lifecycle-and-escalation.md)
+
+## Training, Windows and network investigations
+
+These are my personal projects. Each one gave me a way to practice a skill I use in support.
+
+- **[GunZ Aim and Movement Guide](https://github.com/hypnatiq/gunz-aim-and-movement-guide)**. I wrote step-by-step lessons and made 14 videos to help new and veteran players test how Hall Effect keyboard settings affect where they stop and aim while moving. [Open the guide](https://gunz-guide.netlify.app/).
+- **[HypNO](https://github.com/hypnatiq/hypnatiq-network-observatory)**. I built a Windows tool to check which application opened a connection and compare what Windows reported with a packet capture. [Explore HypNO](https://hyp-no.netlify.app/).
+- **[Enterprise Home Network Virtual Lab](https://github.com/hypnatiq/enterprise-home-network-virtual-lab)**. When a DNS lookup failed in my Hyper-V lab, I checked the return route and firewall rules. I verified that approved requests worked and restricted networks stayed blocked.
+- **[AstrasGunZ network traffic analysis](https://github.com/hypnatiq/network-traffic-analysis-case-study)**. I compared three Wireshark captures and filtered 120,656 records from the longest capture by time, port, protocol and destination. The packets showed where traffic went. I still needed Windows process details to identify the application.
 
 ## How I approach two common support problems
 
@@ -89,11 +98,14 @@ I documented those results and followed up on a repair estimate. Management decl
 - Example addresses use documentation-only ranges when an address is necessary.
 - Nothing in this portfolio authorizes bypassing access controls, changing security policy, or making an unapproved production change.
 
-## Where to start
+## Other projects
 
-1. Read the connectivity case to see how staff helped me trace cables and test payments on both workstations.
-2. Open the guide closest to the issue you want to review.
-3. Use the service-desk standard to see how I record ownership, escalation, rollback, and closure.
+- [AI-Assisted Technical Project Workflow](https://github.com/hypnatiq/ai-assisted-technical-project-workflow) shows how I check AI-assisted work against my own test results.
+- [HypBot Discord Server Builder](https://github.com/hypnatiq/hypbot-discord-server-builder) shows how I plan, check and undo changes to a Discord server.
+- [Hypnatiq DPI Calibrator](https://github.com/hypnatiq/hypnatiq-dpi-calibrator) shows how I test mouse settings on Windows and restore the original settings.
+- [Project Handoff Verification Toolkit](https://github.com/hypnatiq/project-handoff-verification-toolkit) contains the PowerShell scripts I use to check that files arrived intact and identify what changed.
+
+[View all my public repositories](https://github.com/hypnatiq?tab=repositories)
 
 ## Author
 
