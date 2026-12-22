@@ -1,6 +1,12 @@
 # IT Support Documentation Portfolio
 
-If you took over one of my tickets, what would you need to know to pick up where I left off? I wrote these guides and case studies to show what failed, what I tried and how I checked the result. [Start with the two laptops or the site that couldn’t process payments.](#case-studies)
+I write support notes so another technician can pick up a ticket without asking the user to start over. These examples show how I tested equipment, worked with staff remotely and checked whether the original problem came back.
+
+**[Start with the three case studies](#case-studies)**
+
+- One laptop passed four restarts after I reset the BIOS settings and reimaged Windows.
+- Another still wouldn’t charge after I reinstalled Windows and the manufacturer’s drivers. I documented the results for a repair estimate.
+- At a site that couldn’t process payments, I helped staff trace cables and find an extra router. Staff confirmed payments worked on both workstations after we corrected the connections.
 
 I recreated these examples from my own troubleshooting notes and removed identifying details about people, employers, devices and internal systems.
 
