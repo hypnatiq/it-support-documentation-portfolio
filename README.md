@@ -1,6 +1,6 @@
 # IT Support Documentation Portfolio
 
-I wrote these guides to help another technician pick up a ticket without starting over. I record what the user was trying to do, what still worked and what happened after each test. Before I close a ticket, I ask the user to repeat the task that failed.
+If you took over one of my tickets, what would you need to know to pick up where I left off? I wrote these guides and case studies to show what failed, what I tried and how I checked the result. [Start with the two laptops or the site that couldn’t process payments.](#case-studies)
 
 I recreated these examples from my own troubleshooting notes and removed identifying details about people, employers, devices and internal systems.
 
@@ -39,11 +39,35 @@ That sequence helps me distinguish a device configuration issue from an access i
 ### Case studies
 
 - [Anonymized Network Connectivity Incident](case-studies/anonymized-network-connectivity-incident.md)
+- [A laptop that showed a startup error](#a-laptop-that-showed-a-startup-error)
+- [A laptop that shut down when unplugged](#a-laptop-that-shut-down-when-unplugged)
+
+#### A laptop that showed a startup error
+
+One laptop showed an error during startup, even in Safe Mode. When I tried to reimage it, the network boot option was missing. I reset the BIOS settings and checked the boot options again. Once I could start the laptop over the network, I reimaged Windows using PXE.
+
+Since the original problem happened at startup, I restarted the laptop four times. The error didn’t come back during those checks, so I marked it ready for redeployment.
+
+I had changed both the BIOS settings and the Windows installation. I could confirm the laptop passed the startup check, but I couldn’t tell which change cleared the original error.
+
+#### A laptop that shut down when unplugged
+
+A second laptop shut down as soon as I unplugged it, even after two hours on the charger. I reinstalled Windows from a USB drive and installed the manufacturer’s drivers. The USB-A ports worked. The USB-C ports still didn’t work, and the battery stayed at 0% after more than 45 minutes on the charger.
+
+I documented those results and followed up on a repair estimate. Management declined the repair because of the cost and chose to retire the laptop. I could show which functions still failed, but the tests didn’t tell me which component had failed.
+
+#### What I leave for the next technician
+
+- What failed and how did I reproduce it?
+- What still worked under the same conditions?
+- What changed between tests?
+- What happened when I repeated the original task?
+- Was the device ready for use? If it needed more work, who was handling it?
 
 ## How I structure the work
 
 1. Confirm the affected users, systems, and business impact.
-2. Capture a safe baseline.
+2. Write down what still works before making changes.
 3. Start with the least disruptive useful check.
 4. Change one condition at a time.
 5. Record the result after each change.
@@ -61,7 +85,7 @@ That sequence helps me distinguish a device configuration issue from an access i
 
 ## Where to start
 
-1. Read the anonymized connectivity incident to see the full troubleshooting path from observation through validation.
+1. Read the connectivity case to see how staff helped me trace cables and test payments on both workstations.
 2. Open the guide closest to the issue you want to review.
 3. Use the service-desk standard to see how I record ownership, escalation, rollback, and closure.
 
