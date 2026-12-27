@@ -8,6 +8,7 @@ When I pick up a laptop, I want to know what failed and how I’ll know it’s r
 
 ### Case studies
 
+- **[Restored Start and Search after a firewall change](https://github.com/hypnatiq/windows-11-workstation-hardening#start-and-search-troubleshooting).** During my Windows 11 workstation rebuild and firewall hardening project, I compared the failure with saved ESET screenshots, identified the outbound IPv6 loopback rule I had changed, restored access to `::1`, restarted Search and repeated the original test successfully.
 - [Two keys failed before Windows loaded](#two-keys-failed-before-windows-loaded). The issue continued after a fresh installation. We sent the laptop to the manufacturer, who reported physical damage.
 - [A laptop came in labeled for network imaging](#a-laptop-came-in-labeled-for-network-imaging). A teammate found a disabled computer account. I verified that I could sign in after it was re-enabled.
 - [The touchpad missed some clicks](#the-touchpad-missed-some-clicks). I could reproduce the issue by changing where I pressed.
